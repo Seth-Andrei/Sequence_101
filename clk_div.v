@@ -22,9 +22,9 @@ module  clk_div(clk_out,clk_led,clk_in);
  
  // 1s clock @50MHz
  
- parameter integer PERIOD_OUT 	= 1;							 // 1 second
- parameter integer FREQ_IN 		= 50_000_000;				//
- parameter integer TICKS 			= (FREQ_IN*PERIOD_OUT)/2; // no. of ticks per 1.5s (formula: ticks - input freqeuncy * second) / 2)
+ parameter integer PERIOD_OUT 	= 1;								 // 1 second
+ parameter integer FREQ_IN 		= 50_000_000;					// 50Mhz by default
+ localparam integer TICKS 			= (FREQ_IN*PERIOD_OUT)/2; // no. of ticks per 1.5s (formula: ticks - input freqeuncy * second) / 2)
  
  //Clock Generator
  integer tick_cnt						= 0;
